@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechNova Solutions | IT Company</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#home">
+            <i class="bi bi-cpu-fill"></i>
+            Tech<span>Nova</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto me-3">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">Services</a>
+                </li>
+
+                <!-- DROPDOWN -->
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       data-bs-toggle="dropdown">
+                        More
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="#projects">
+                                Our Projects
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#team">
+                                Why Choose Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#contact">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- SEARCH BAR -->
+            <form class="d-flex" role="search"
+                  onsubmit="event.preventDefault(); searchServices();">
+
+                <input class="form-control form-control-sm me-2"
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search services">
+
+                <button class="btn btn-outline-light btn-sm" type="submit">
+                    <i class="bi bi-search"></i>
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<header class="hero" id="home">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <span class="badge-text">
+                    INNOVATION • TECHNOLOGY • GROWTH
+                </span>
+
+                <h1>
+                    We Build Digital
+                    <span>Solutions</span>
+                    For Your Business
+                </h1>
+
+                <p class="hero-description">
+                    TechNova Solutions helps businesses grow
+                    with modern websites, mobile applications
+                    and innovative technology services.
+                </p>
+
+                <a href="#services" class="btn btn-main">
+                    Explore Services
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+                <a href="#contact" class="btn btn-outline-light ms-2">
+                    Contact Us
+                </a>
+
+            </div>
+
+            <div class="col-lg-5 mt-5 mt-lg-0">
+
+                <div class="hero-graphic">
+
+                    <i class="bi bi-cpu-fill main-icon"></i>
+
+                    <div class="floating-icon icon-one">
+                        <i class="bi bi-code-slash"></i>
+                    </div>
+
+                    <div class="floating-icon icon-two">
+                        <i class="bi bi-phone"></i>
+                    </div>
+
+                    <div class="floating-icon icon-three">
+                        <i class="bi bi-cloud-check"></i>
+                    </div>
+
+                    <h4>Technology for Tomorrow</h4>
+
+                    <p>Building smarter digital experiences.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</header>
+
+
+<!-- ABOUT SECTION -->
+<section class="about-section section-padding" id="about">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 mb-4">
+
+                <span class="section-label">ABOUT OUR COMPANY</span>
+
+                <h2 class="section-heading">
+                    Technology That Moves Your Business Forward
+                </h2>
+
+                <p>
+                    TechNova Solutions is a modern IT company
+                    focused on providing creative and reliable
+                    digital solutions.
+                </p>
+
+                <p>
+                    Our goal is to help businesses improve their
+                    online presence through professional websites,
+                    applications and technology services.
+                </p>
+
+                <a href="#contact" class="btn btn-main">
+                    Learn More
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="about-box">
+
+                    <div class="about-symbol">
+                        <i class="bi bi-lightbulb-fill"></i>
+                    </div>
+
+                    <h3>Innovation Is Our Passion</h3>
+
+                    <p>
+                        We combine creativity, technology and
+                        smart ideas to create better digital
+                        experiences for our clients.
+                    </p>
+
+                    <div class="row mt-4">
+
+                        <div class="col-6">
+                            <h3 class="highlight-number">100%</h3>
+                            <p>Commitment</p>
+                        </div>
+
+                        <div class="col-6">
+                            <h3 class="highlight-number">24/7</h3>
+                            <p>Digital Support</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SERVICES SECTION -->
+<section class="services-section section-padding" id="services">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-label">WHAT WE OFFER</span>
+
+            <h2 class="section-heading">
+                Our Professional Services
+            </h2>
+
+            <p class="section-description">
+                We provide modern technology solutions
+                to help your business succeed.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4" id="serviceCards">
+
+            <!-- SERVICE 1 -->
+            <div class="col-md-6 col-lg-3 service-item">
+
+                <div class="card service-card h-100">
+
+                    <div class="service-icon">
+                        <i class="bi bi-code-square"></i>
+                    </div>
+
+                    <div class="card-body">
+
+                        <h4>Web Development</h4>
+
+                        <p>
+                            Responsive and professional websites
+                            for businesses and organizations.
+                        </p>
+
+                        <a href="#contact">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- SERVICE 2 -->
+            <div class="col-md-6 col-lg-3 service-item">
+
+                <div class="card service-card h-100">
+
+                    <div class="service-icon">
+                        <i class="bi bi-phone"></i>
+                    </div>
+
+                    <div class="card-body">
+
+                        <h4>App Development</h4>
+
+                        <p>
+                            Modern mobile applications designed
+                            for better customer experiences.
+                        </p>
+
+                        <a href="#contact">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- SERVICE 3 -->
+            <div class="col-md-6 col-lg-3 service-item">
+
+                <div class="card service-card h-100">
+
+                    <div class="service-icon">
+                        <i class="bi bi-palette"></i>
+                    </div>
+
+                    <div class="card-body">
+
+                        <h4>UI/UX Design</h4>
+
+                        <p>
+                            Attractive and user-friendly designs
+                            for websites and mobile applications.
+                        </p>
+
+                        <a href="#contact">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- SERVICE 4 -->
+            <div class="col-md-6 col-lg-3 service-item">
+
+                <div class="card service-card h-100">
+
+                    <div class="service-icon">
+                        <i class="bi bi-shield-lock"></i>
+                    </div>
+
+                    <div class="card-body">
+
+                        <h4>IT Consultancy</h4>
+
+                        <p>
+                            Technology guidance and digital
+                            solutions for growing businesses.
+                        </p>
+
+                        <a href="#contact">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="text-center mt-4 d-none">
+            No matching services found.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section class="why-section section-padding" id="team">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-label">OUR ADVANTAGES</span>
+
+            <h2 class="section-heading">
+                Why Choose TechNova?
+            </h2>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4 text-center">
+
+                <i class="bi bi-people-fill why-icon"></i>
+
+                <h4>Expert Team</h4>
+
+                <p>
+                    A creative approach to solving
+                    technology challenges.
+                </p>
+
+            </div>
+
+            <div class="col-md-4 text-center">
+
+                <i class="bi bi-lightning-charge-fill why-icon"></i>
+
+                <h4>Modern Technology</h4>
+
+                <p>
+                    We focus on modern tools and
+                    innovative digital solutions.
+                </p>
+
+            </div>
+
+            <div class="col-md-4 text-center">
+
+                <i class="bi bi-headset why-icon"></i>
+
+                <h4>Customer Support</h4>
+
+                <p>
+                    We value communication and
+                    customer satisfaction.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section class="projects-section section-padding" id="projects">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-label">OUR WORK</span>
+
+            <h2 class="section-heading">
+                Featured Projects
+            </h2>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="project-card project-one">
+
+                    <i class="bi bi-globe2"></i>
+
+                    <h4>Business Website</h4>
+
+                    <p>
+                        Modern website for a growing business.
+                    </p>
+
+                    <span>Web Development</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="project-card project-two">
+
+                    <i class="bi bi-cart-check"></i>
+
+                    <h4>E-Commerce Platform</h4>
+
+                    <p>
+                        Online shopping experience for customers.
+                    </p>
+
+                    <span>Online Business</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="project-card project-three">
+
+                    <i class="bi bi-phone-fill"></i>
+
+                    <h4>Mobile Application</h4>
+
+                    <p>
+                        A simple and modern mobile app concept.
+                    </p>
+
+                    <span>App Development</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- TESTIMONIAL SECTION -->
+<section class="testimonial-section section-padding">
+
+    <div class="container text-center">
+
+        <span class="section-label">CLIENT FEEDBACK</span>
+
+        <h2 class="section-heading">
+            What People Say
+        </h2>
+
+        <div class="testimonial-box mx-auto mt-4">
+
+            <i class="bi bi-chat-quote-fill quote-icon"></i>
+
+            <p>
+                "A professional approach, creative ideas
+                and a strong focus on delivering quality
+                digital solutions."
+            </p>
+
+            <h5>Business Client</h5>
+
+            <span>Customer Feedback</span>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact-section section-padding" id="contact">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <div class="col-lg-5">
+
+                <span class="section-label">GET IN TOUCH</span>
+
+                <h2 class="section-heading">
+                    Let's Discuss Your Next Project
+                </h2>
+
+                <p>
+                    Have an idea or business requirement?
+                    Contact our team to discuss your project.
+                </p>
+
+                <div class="contact-detail">
+                    <i class="bi bi-envelope-fill"></i>
+                    <span>info@technova.example</span>
+                </div>
+
+                <div class="contact-detail">
+                    <i class="bi bi-telephone-fill"></i>
+                    <span>+92 300 0000000</span>
+                </div>
+
+                <div class="contact-detail">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span>Pakistan</span>
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-7">
+
+                <div class="contact-form">
+
+                    <h3>Send Us a Message</h3>
+
+                    <form action="#" method="get">
+
+                        <div class="mb-3">
+                            <input type="text"
+                                class="form-control"
+                                placeholder="Your Name"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email"
+                                class="form-control"
+                                placeholder="Your Email"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="text"
+                                class="form-control"
+                                placeholder="Subject">
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea class="form-control"
+                                rows="4"
+                                placeholder="Your Message"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-main w-100">
+                            Send Message
+                            <i class="bi bi-send"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-5">
+
+                <a href="#home" class="footer-brand">
+                    <i class="bi bi-cpu-fill"></i>
+                    TechNova
+                </a>
+
+                <p>
+                    Providing innovative technology
+                    solutions for a smarter digital future.
+                </p>
+
+            </div>
+
+
+            <div class="col-6 col-lg-3">
+
+                <h5>Quick Links</h5>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#about">About</a></li>
+
+                    <li><a href="#services">Services</a></li>
+
+                    <li><a href="#projects">Projects</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="col-6 col-lg-4">
+
+                <h5>Follow Us</h5>
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/"
+                       aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                    <a href="https://www.twitter.com/"
+                       aria-label="Twitter">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright text-center">
+            © 2026 TechNova Solutions. All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+
+
+<!-- BOOTSTRAP JAVASCRIPT FOR NAVBAR AND DROPDOWN -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- SEARCH FUNCTION -->
+<script>
+
+function searchServices() {
+
+    let input = document.getElementById("searchInput")
+        .value.toLowerCase().trim();
+
+    let cards = document.querySelectorAll(".service-item");
+
+    let count = 0;
+
+    cards.forEach(function(card) {
+
+        let text = card.innerText.toLowerCase();
+
+        if (text.includes(input)) {
+
+            card.classList.remove("d-none");
+            count++;
+
+        } else {
+
+            card.classList.add("d-none");
+
+        }
+
+    });
+
+    document.getElementById("noResults")
+        .classList.toggle("d-none", count !== 0);
+
+}
+
+</script>
+
+</body>
+</html>
